@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(source ~/.zshrc && node dist/cli.js agent -m \"你好，请用一句话介绍你自己\")"
+    ]
+  }
+}
